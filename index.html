@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jay Parmar | BE student, aspiring web developer, AI enthusiast. Modern personal portfolio website with projects, skills, and contact details." />
+  <meta name="author" content="Jay Parmar" />
+  <title>Jay Parmar | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-NbnZOI5whqjFpa1j2K2ovHniI1HhWctvqVwDqrKLX6ERtYz2Ut9yRXl1qgW8Ii7dvlznxXKbDlfd5vU8zOeQ0A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Jay<span>Parmar</span></a>
+      <nav class="nav-bar" id="nav-bar">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open mobile menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hi, I'm</p>
+          <h1>Jay Parmar</h1>
+          <p class="hero-subtitle">BE Student | Aspiring Web Developer | AI Enthusiast</p>
+          <p class="hero-text">I am a passionate BE student with a strong interest in technology, Artificial Intelligence, prompt engineering, and web development. I enjoy learning modern digital tools and building creative digital solutions.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-card">
+            <div class="hero-code">
+              <span class="code-line">const future = &#123; AI: 'learning', web: 'building' &#125;;</span>
+              <span class="code-line">const energy = 'creativity';</span>
+              <span class="code-line">console.log('Empowering digital solutions');</span>
+            </div>
+            <div class="hero-illustration">
+              <div class="hero-blob"></div>
+              <div class="hero-icon-circle"><i class="fa-solid fa-robot"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container section-header reveal">
+        <span class="section-tag">About</span>
+        <h2>Professional Journey</h2>
+      </div>
+      <div class="container about-grid">
+        <div class="about-card glass-card reveal">
+          <h3>My Story</h3>
+          <p>I am pursuing a Bachelor of Business Administration (BBA) and I am deeply interested in Artificial Intelligence, web development, business technology, and continuous learning. I enjoy solving problems by blending technical creativity with strong analytical thinking.</p>
+          <p>My journey is focused on developing practical digital solutions that support business growth while exploring the latest AI tools and web techniques. I strive to create meaningful work, stay curious, and keep improving every day.</p>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="highlight-item">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h4>AI & Prompt Engineering</h4>
+            <p>Building intelligent workflows that deliver modern value.</p>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-code"></i>
+            <h4>Web Development</h4>
+            <p>Crafting responsive, polished websites with clean code.</p>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-briefcase"></i>
+            <h4>Business Technology</h4>
+            <p>Connecting technical solutions to business goals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container section-header reveal">
+        <span class="section-tag">Skills</span>
+        <h2>Technical & Soft Skills</h2>
+      </div>
+      <div class="container skills-grid">
+        <article class="skill-card glass-card reveal delay-1">
+          <i class="fa-brands fa-python"></i>
+          <h3>Python</h3>
+          <p>Clean scripting, automation, and AI-driven workflows.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-2">
+          <i class="fa-brands fa-html5"></i>
+          <h3>HTML5</h3>
+          <p>Semantic structure for accessible and SEO-friendly pages.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-3">
+          <i class="fa-brands fa-css3-alt"></i>
+          <h3>CSS3</h3>
+          <p>Modern styling with responsive layouts and effects.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-4">
+          <i class="fa-brands fa-js"></i>
+          <h3>JavaScript</h3>
+          <p>Interactive experiences with polished UI animations.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-5">
+          <i class="fa-solid fa-code-branch"></i>
+          <h3>Git & GitHub</h3>
+          <p>Version control, collaboration, and code management.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-6">
+          <i class="fa-solid fa-robot"></i>
+          <h3>AI Tools</h3>
+          <p>Prompt design, tool exploration, and intelligent solutions.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-7">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>Communication</h3>
+          <p>Clear ideas, collaborative teamwork, and active listening.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-8">
+          <i class="fa-solid fa-people-group"></i>
+          <h3>Leadership</h3>
+          <p>Motivating teams and delivering shared project outcomes.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-9">
+          <i class="fa-solid fa-handshake-angle"></i>
+          <h3>Teamwork</h3>
+          <p>Reliable collaboration across projects and ideas.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-10">
+          <i class="fa-solid fa-lightbulb-exclamation"></i>
+          <h3>Problem Solving</h3>
+          <p>Creative thinking for smart, efficient solutions.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-11">
+          <i class="fa-solid fa-clock"></i>
+          <h3>Time Management</h3>
+          <p>Organizing priorities with focus and consistency.</p>
+        </article>
+        <article class="skill-card glass-card reveal delay-12">
+          <i class="fa-solid fa-file-lines"></i>
+          <h3>Microsoft Office</h3>
+          <p>Professional documentation and business productivity.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2>Featured Work</h2>
+      </div>
+      <div class="container projects-grid">
+        <article class="project-card glass-card reveal delay-1">
+          <div class="project-badge">Health Reminder App</div>
+          <h3>Smart Health Reminder</h3>
+          <p>A smart application that helps users manage daily health reminders and schedules with clarity and consistency.</p>
+          <div class="project-tags">
+            <span>UI Design</span>
+            <span>Productivity</span>
+            <span>Health</span>
+          </div>
+          <a href="#contact" class="project-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="project-card glass-card reveal delay-2">
+          <div class="project-badge">Personal Portfolio Website</div>
+          <h3>Portfolio Showcase</h3>
+          <p>A responsive portfolio website that showcases skills, creative vision, and professional growth using modern web design principles.</p>
+          <div class="project-tags">
+            <span>Responsive</span>
+            <span>Animations</span>
+            <span>Branding</span>
+          </div>
+          <a href="#contact" class="project-link">Discuss Collaboration <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="project-card glass-card reveal delay-3">
+          <div class="project-badge">Future Goals</div>
+          <h3>Learning Roadmap</h3>
+          <p>Focused on advancing skills in Artificial Intelligence, Prompt Engineering, Full Stack Web Development, and Business Technology.</p>
+          <div class="project-tags">
+            <span>Growth</span>
+            <span>AI</span>
+            <span>Web</span>
+          </div>
+          <a href="#contact" class="project-link">Connect Today <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2>Let’s Work Together</h2>
+      </div>
+      <div class="container contact-grid">
+        <div class="contact-details glass-card reveal delay-1">
+          <h3>Get in Touch</h3>
+          <p>I’m available for web development collaborations, AI learning projects, and new business ideas.</p>
+          <div class="contact-item">
+            <i class="fa-solid fa-user"></i>
+            <div>
+              <h4>Name</h4>
+              <p>Jay Parmar</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:jay.parmar.ai@gmail.com">jay.parmar.ai@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-linkedin"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <p><a href="https://www.linkedin.com/in/dte-gecbh-com-jay-parmar" target="_blank" rel="noopener">linkedin.com/in/dte-gecbh-com-jay-parmar</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <h4>GitHub</h4>
+              <p><a href="https://github.com/jayyhp-07" target="_blank" rel="noopener">github.com/jayyhp-07</a></p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass-card reveal delay-2" id="contact-form">
+          <h3>Send a Message</h3>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note">This form is ready for deployment and can be wired to any email or form backend service.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Jay Parmar. All Rights Reserved.</p>
+      <div class="footer-social">
+        <a href="https://github.com/jayyhp-07" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/dte-gecbh-com-jay-parmar" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
